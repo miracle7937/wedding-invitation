@@ -772,8 +772,117 @@ body {
 .rsvp-note {
   text-align: center;
   color: var(--color-text-soft);
-  margin-bottom: 2rem;
+  margin-bottom: 0.75rem;
   font-size: 0.95rem;
+}
+
+.rsvp-form-intro {
+  text-align: center;
+  color: var(--color-text-soft);
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.rsvp-btn-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.rsvp-google-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.1rem 2.25rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #b8960c 0%, #9a7b0a 40%, #8b6914 100%);
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 20px rgba(154, 123, 79, 0.4),
+    0 0 0 2px rgba(255, 235, 200, 0.3);
+  animation: rsvpPulse 2.2s ease-in-out infinite, rsvpGlow 2.5s ease-in-out infinite;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.3s ease;
+}
+
+.rsvp-google-btn:hover {
+  animation: rsvpPulseHover 0.6s ease-in-out infinite, rsvpGlowHover 0.8s ease-in-out infinite;
+}
+.rsvp-google-btn:hover .rsvp-btn-shine {
+  animation: rsvpShine 1.2s ease-in-out infinite;
+}
+
+.rsvp-btn-text {
+  position: relative;
+  z-index: 1;
+}
+
+.rsvp-btn-shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    transparent 35%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 65%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  animation: rsvpShine 3s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes rsvpPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes rsvpPulseHover {
+  0%, 100% { transform: scale(1.06); }
+  50% { transform: scale(1.12); }
+}
+
+@keyframes rsvpGlow {
+  0%, 100% {
+    box-shadow:
+      0 4px 20px rgba(154, 123, 79, 0.4),
+      0 0 0 2px rgba(255, 235, 200, 0.3),
+      0 0 30px rgba(255, 200, 100, 0.15);
+  }
+  50% {
+    box-shadow:
+      0 6px 28px rgba(154, 123, 79, 0.5),
+      0 0 0 2px rgba(255, 235, 200, 0.5),
+      0 0 50px rgba(255, 200, 100, 0.3);
+  }
+}
+
+@keyframes rsvpGlowHover {
+  0%, 100% {
+    box-shadow:
+      0 8px 32px rgba(154, 123, 79, 0.5),
+      0 0 40px rgba(255, 200, 100, 0.4),
+      0 0 0 3px rgba(255, 235, 200, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 10px 40px rgba(154, 123, 79, 0.6),
+      0 0 60px rgba(255, 200, 100, 0.5),
+      0 0 0 3px rgba(255, 255, 255, 0.4);
+  }
+}
+
+@keyframes rsvpShine {
+  0% { transform: translateX(-100%) skewX(-15deg); }
+  40%, 60% { transform: translateX(100%) skewX(-15deg); }
+  100% { transform: translateX(100%) skewX(-15deg); }
 }
 
 .rsvp-form {

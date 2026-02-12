@@ -192,28 +192,18 @@
       <div class="container container-narrow">
         <h2 class="section-title animate-on-scroll animate-title">RSVP</h2>
         <p class="rsvp-note animate-on-scroll">Kindly respond by the 10th of April 2026</p>
-        <form class="rsvp-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <input type="hidden" name="_subject" value="Wedding RSVP" />
-          <div class="form-row animate-on-scroll">
-            <label for="name">Your name</label>
-            <input type="text" id="name" name="name" required placeholder="Full name" />
-          </div>
-          <div class="form-row animate-on-scroll">
-            <label for="guests">Number of guests</label>
-            <select id="guests" name="guests">
-              <option value="1">1</option>
-              <option value="2" selected>2</option>
-              <option value="3">3</option>
-              <option value="4">4</option>
-              <option value="5+">5+</option>
-            </select>
-          </div>
-          <div class="form-row animate-on-scroll">
-            <label for="message">A note (optional)</label>
-            <textarea id="message" name="message" rows="3" placeholder="We can't wait to see you!"></textarea>
-          </div>
-          <button type="submit" class="btn btn-submit animate-on-scroll">Send RSVP</button>
-        </form>
+        <p class="rsvp-form-intro animate-on-scroll">Click below to submit your name and response.</p>
+        <div class="rsvp-btn-wrap animate-on-scroll">
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLScnsAYkBl3seWkKBqyZCs64LxqpcGcq84SdwlXul2milWW4vg/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn rsvp-google-btn"
+          >
+            <span class="rsvp-btn-shine"></span>
+            <span class="rsvp-btn-text">Fill RSVP form (Google Form)</span>
+          </a>
+        </div>
         <p class="rsvp-love animate-on-scroll">We can't wait to celebrate with you.</p>
       </div>
     </section>
